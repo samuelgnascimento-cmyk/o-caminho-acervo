@@ -11,3 +11,20 @@ O catálogo de cada pasta fica dentro do app (`public/data/acervo.json` e `publi
   Convertidos do USFM sem alterar o texto. Gerado por `scripts/build_biblias.ts`.
 
 Os textos pertencem ao domínio público ou aos seus detentores, conforme indicado em cada arquivo.
+
+## `audiovisual/`: Laboratório Audiovisual de Línguas
+
+Mídia pesada do laboratório, baixada só quando o aluno abre a sala (e guardada offline se ele fixar).
+Os dados de cada item (tempos, perguntas, créditos) ficam no app, em `src/lib/audiovisual/`.
+
+- `cenas/<id>.mp4` (H.264 480p, AAC mono 64k, 7–9 s): Dublagem no Congelamento.
+  Todos de *His Girl Friday* (Howard Hawks, Columbia, 1940), registro não renovado, domínio público nos EUA;
+  cópia de <https://archive.org/details/his_girl_friday>.
+- `mudos/<id>.mp4` (sem som, ~15 s): narração ao vivo. Prelinger Archives / Internet Archive:
+  `moinho` e `forno` = *Bread: The Staff of Life* (mudo, c. 1920); `ferreiros` = *Blacksmith Scene* (Edison, 1893);
+  `rua` = *A Trip Down Market Street* (Miles Brothers, 1906); `oficina` = *Automotive Service* (1940);
+  `tempestade` = *Rain for the Earth* (WPA, 1937, governo federal dos EUA);
+  `ovelhas` = *Sheep* (The Texas Company, 1954; aviso de copyright de 1954, renovação não localizada).
+- `fotos/<id>.jpg` (Olhar de Detetive): Farm Security Administration / Office of War Information, Library of Congress
+  (obras do governo federal dos EUA, domínio público). Russell Lee (Pilottown 1938, Funkley 1937, Tombstone 1940,
+  Winton 1937), Arthur Rothstein (Newport 1937), Ben Shahn (Plain City 1938). O número do item da LoC está no app.
