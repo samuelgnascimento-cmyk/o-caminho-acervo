@@ -1,0 +1,9 @@
+Phonon 40M multilingual by Gradium
+Source: https://huggingface.co/gradium/phonon-40m-multilingual at revision a411985d04262e21e306e505bd59d8fe30bd486b
+License: Creative Commons Attribution-NonCommercial 4.0 International (LICENSE)
+Files copied unchanged: config.json, tokenizer.json, model.q8.gguf
+
+voices/0zLApsZfVLLNaEGl.safetensors: Trevor, Gradium catalogue voice (English, en-us, male, middle-aged)
+Source: https://huggingface.co/gradium/phonon-voices at revision 0ee17205f254b5abc43b266c8a0f215565c352f7
+License: Apache License 2.0 (voices/LICENSE)
+Copied unchanged under its catalogue file name.
