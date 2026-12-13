@@ -19,12 +19,18 @@ Os dados de cada item (tempos, perguntas, créditos) ficam no app, em `src/lib/a
 
 - `cenas/<id>.mp4` (H.264 480p, AAC mono 64k, 7–9 s): Dublagem no Congelamento.
   Todos de *His Girl Friday* (Howard Hawks, Columbia, 1940), registro não renovado, domínio público nos EUA;
-  cópia de <https://archive.org/details/his_girl_friday>.
+  cópia de <https://archive.org/details/his_girl_friday>. `discurso` (0.9.18): a nota do governador ditada na sala de imprensa (51:53–52:04).
 - `mudos/<id>.mp4` (sem som, ~15 s): narração ao vivo. Prelinger Archives / Internet Archive:
   `moinho` e `forno` = *Bread: The Staff of Life* (mudo, c. 1920); `ferreiros` = *Blacksmith Scene* (Edison, 1893);
   `rua` = *A Trip Down Market Street* (Miles Brothers, 1906); `oficina` = *Automotive Service* (1940);
   `tempestade` = *Rain for the Earth* (WPA, 1937, governo federal dos EUA);
   `ovelhas` = *Sheep* (The Texas Company, 1954; aviso de copyright de 1954, renovação não localizada).
+  Trilha de inglês (0.9.18), todos Prelinger Archives marcados como domínio público (CC Public Domain Mark) no Internet Archive:
+  `despertar`, `ida-trabalho`, `cozinha`, `cafe-familia`, `telefone` = *Have I Told You Lately That I Love You?* (USC, 1958, `HaveITol1958`);
+  `jantar-familia`, `cumprimento` = *A Date with Your Family* (1950, `DateWith1950`); `pedestre` = *When You Are a Pedestrian* (1948, `WhenYouA1948`);
+  `trem`, `metro` = *Arteries of New York City* (1941, `Arteries1941`); `grafica`, `tipografo` = *Printing* (1947, `Printing1947`);
+  `despedida` = *How to Go Places* (1954, `HowtoGoP1954`); `manha`, `fabrica` = *From Dawn to Sunset* (Chevrolet, 1937, `FromDawn1937`);
+  `refeicao` = *Good Eating Habits* (1951, `GoodEati1951`). Recortes de 10–24 s, 320×240, sem som.
 - `fotos/<id>.jpg` (Olhar de Detetive): Farm Security Administration / Office of War Information, Library of Congress
   (obras do governo federal dos EUA, domínio público). Russell Lee (Pilottown 1938, Funkley 1937, Tombstone 1940,
   Winton 1937), Arthur Rothstein (Newport 1937), Ben Shahn (Plain City 1938). O número do item da LoC está no app.
