@@ -31,6 +31,9 @@ Os dados de cada item (tempos, perguntas, créditos) ficam no app, em `src/lib/a
   `trem`, `metro` = *Arteries of New York City* (1941, `Arteries1941`); `grafica`, `tipografo` = *Printing* (1947, `Printing1947`);
   `despedida` = *How to Go Places* (1954, `HowtoGoP1954`); `manha`, `fabrica` = *From Dawn to Sunset* (Chevrolet, 1937, `FromDawn1937`);
   `refeicao` = *Good Eating Habits* (1951, `GoodEati1951`). Recortes de 10–24 s, 320×240, sem som.
+  A1 da Trilha (#19-A), 20–28 s, sem som: `a1-mesa`, `a1-louca`, `a1-carro`, `a1-telefone` = *Have I Told You Lately…* (1958);
+  `a1-visitas`, `a1-jantar` = *A Date with Your Family* (1950); `a1-almoco` = *Good Eating Habits* (1951);
+  `a1-rua` = *When You Are a Pedestrian* (1948); `a1-malas` = *How to Go Places* (1954).
 - `filmes/<id>.mp4` (320×240, H.264 CRF 30, AAC mono 48k, com som): filmes narrados longos das aulas-mosaico da Trilha
   (B2 4–7 min, C1 5–10, C2 8–15), com checkpoints e transcrição no app (`src/lib/escolinguas/trilha/filmes.ts`).
   Prelinger Archives, domínio público (CC Public Domain Mark) no Internet Archive:
