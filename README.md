@@ -49,11 +49,17 @@ Os dados de cada item (tempos, perguntas, créditos) ficam no app, em `src/lib/a
   `b1-sem-peru` (0:30, 3:50), `b1-gratidao` (6:15, 3:55) e `b1-pai` (10:00, 2:10) = *A Day of Thanksgiving* (Centron, 1951, `DayofTha1951`);
   `b1-chaves` (2:25, 3:50) = *How to Go Places* (Jam Handy para a Chevrolet, 1954, `HowtoGoP1954`).
 - `filmes/b2-*.mp4` (Trilha #19-D, B2): trechos com som de 4–5,5 min (início, duração) do Prelinger Archives:
-  `b2-sala-azul` (0:04, 4:18), `b2-carro` (3:20, 5:00) e `b2-conferencia` (8:25, 4:47) = *Getting Along With Parents* (Encyclopaedia Britannica Films, 1954, `0018_Getting_Along_With_Parents_18_43_08_07`; uso livre no acervo Prelinger, a página não traz a marca de domínio público);
+  `b2-sala-azul` (0:04, 4:18), `b2-carro` (3:20, 5:00) e `b2-conferencia` (8:25, 4:47) = *Getting Along With Parents* (Encyclopaedia Britannica Films, 1954, `0018_Getting_Along_With_Parents_18_43_08_07`; domínio público, obra de 1954);
   `b2-quem-manda` (3:48, 4:30) e `b2-orcamento` (8:16, 4:10) = *Who's Boss?* (Affiliated Film Producers, 1950, `WhosBoss1950`);
   `b2-kennedy` (1:37, 5:23) e `b2-nixon` (7:26, 5:14) = *1960 Kennedy-Nixon Debate (Part I)* (`1960_kennedy-nixon_1`);
   `b2-temper` (2:48, 5:02) e `b2-controle` (9:13, 4:04) = *Control Your Emotions* (Coronet, 1950, `ControlY1950`);
   `b2-convite` (0:25, 4:35) e `b2-encontro` (4:56, 4:54) = *Are You Popular?* (Coronet, 1947, `0248_Are_You_Popular_E00020_19_00_34_00`; domínio público nos EUA).
+- `filmes/c1-*.mp4` (Trilha #19-E, C1): trechos com som de 5–7 min (início, duração), velocidade nativa, do Internet Archive:
+  `c1-walter` (3:28, 7:04) e `c1-bruce` (10:28, 7:14) = *His Girl Friday* (Howard Hawks, Columbia, 1940, `his_girl_friday_ipod`; domínio público, direitos não renovados);
+  `c1-lixao` (1:44, 5:56) e `c1-gala` (9:04, 5:58) = *My Man Godfrey* (Gregory La Cava, Universal, 1936, `MyManGodfrey1936`; domínio público, direitos não renovados);
+  `c1-invencao` (9:05, 5:26) e `c1-heloch` (20:28, 5:12) = *Meet John Doe* (Frank Capra, 1941, `meet_john_doe_ipod`; domínio público, direitos não renovados);
+  `c1-esqui` (3:39, 5:04) e `c1-cia` (18:58, 5:24) = *Charade* (Stanley Donen, Universal, 1963, `charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie`; domínio público, lançado sem aviso de copyright);
+  `c1-semana` (7:20, 6:05) = *1960 Kennedy-Nixon Debate (Part II)* (NBC, 07/10/1960, `1960_kennedy-nixon_2`; Prelinger, Public Domain Mark).
 - `fotos/<id>.jpg` (Olhar de Detetive): Farm Security Administration / Office of War Information, Library of Congress
   (obras do governo federal dos EUA, domínio público). Russell Lee (Pilottown 1938, Funkley 1937, Tombstone 1940,
   Winton 1937), Arthur Rothstein (Newport 1937), Ben Shahn (Plain City 1938). O número do item da LoC está no app.
