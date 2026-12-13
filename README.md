@@ -43,6 +43,11 @@ Os dados de cada item (tempos, perguntas, créditos) ficam no app, em `src/lib/a
   `tipografia` = *Printing* (Burton Holmes / Vocational Guidance Films, 1947, `Printing1947`), 5:30 a partir de 0:20;
   `arterias` = *Arteries of New York City* (Encyclopaedia Britannica Films, 1941, `Arteries1941`), inteiro, 9:28;
   `atomo` = *A Is for Atom* (John Sutherland Productions para a General Electric, 1953, `isforAto1953`), inteiro, 14:43.
+  B1 da Trilha (#19-C), trechos com som de 2–4 min, legenda e paradas no app (`trilha/filmesB1.ts`):
+  `b1-jantar` (0:15, 3:05), `b1-surpresas` (3:35, 2:45) e `b1-boasmaneiras` (6:40, 3:20) = *A Date With Your Family* (Simmel-Meservey, 1950, `DateWith1950`);
+  `b1-barriga` (1:45, 3:15) e `b1-cafe` (5:45, 3:40) = *Good Eating Habits* (Coronet, 1951, `GoodEati1951`);
+  `b1-sem-peru` (0:30, 3:50), `b1-gratidao` (6:15, 3:55) e `b1-pai` (10:00, 2:10) = *A Day of Thanksgiving* (Centron, 1951, `DayofTha1951`);
+  `b1-chaves` (2:25, 3:50) = *How to Go Places* (Jam Handy para a Chevrolet, 1954, `HowtoGoP1954`).
 - `fotos/<id>.jpg` (Olhar de Detetive): Farm Security Administration / Office of War Information, Library of Congress
   (obras do governo federal dos EUA, domínio público). Russell Lee (Pilottown 1938, Funkley 1937, Tombstone 1940,
   Winton 1937), Arthur Rothstein (Newport 1937), Ben Shahn (Plain City 1938). O número do item da LoC está no app.
