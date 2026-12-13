@@ -31,6 +31,12 @@ Os dados de cada item (tempos, perguntas, créditos) ficam no app, em `src/lib/a
   `trem`, `metro` = *Arteries of New York City* (1941, `Arteries1941`); `grafica`, `tipografo` = *Printing* (1947, `Printing1947`);
   `despedida` = *How to Go Places* (1954, `HowtoGoP1954`); `manha`, `fabrica` = *From Dawn to Sunset* (Chevrolet, 1937, `FromDawn1937`);
   `refeicao` = *Good Eating Habits* (1951, `GoodEati1951`). Recortes de 10–24 s, 320×240, sem som.
+- `filmes/<id>.mp4` (320×240, H.264 CRF 30, AAC mono 48k, com som): filmes narrados longos das aulas-mosaico da Trilha
+  (B2 4–7 min, C1 5–10, C2 8–15), com checkpoints e transcrição no app (`src/lib/escolinguas/trilha/filmes.ts`).
+  Prelinger Archives, domínio público (CC Public Domain Mark) no Internet Archive:
+  `tipografia` = *Printing* (Burton Holmes / Vocational Guidance Films, 1947, `Printing1947`), 5:30 a partir de 0:20;
+  `arterias` = *Arteries of New York City* (Encyclopaedia Britannica Films, 1941, `Arteries1941`), inteiro, 9:28;
+  `atomo` = *A Is for Atom* (John Sutherland Productions para a General Electric, 1953, `isforAto1953`), inteiro, 14:43.
 - `fotos/<id>.jpg` (Olhar de Detetive): Farm Security Administration / Office of War Information, Library of Congress
   (obras do governo federal dos EUA, domínio público). Russell Lee (Pilottown 1938, Funkley 1937, Tombstone 1940,
   Winton 1937), Arthur Rothstein (Newport 1937), Ben Shahn (Plain City 1938). O número do item da LoC está no app.
