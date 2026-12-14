@@ -60,6 +60,12 @@ Os dados de cada item (tempos, perguntas, créditos) ficam no app, em `src/lib/a
   `c1-invencao` (9:05, 5:26) e `c1-heloch` (20:28, 5:12) = *Meet John Doe* (Frank Capra, 1941, `meet_john_doe_ipod`; domínio público, direitos não renovados);
   `c1-esqui` (3:39, 5:04) e `c1-cia` (18:58, 5:24) = *Charade* (Stanley Donen, Universal, 1963, `charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie`; domínio público, lançado sem aviso de copyright);
   `c1-semana` (7:20, 6:05) = *1960 Kennedy-Nixon Debate (Part II)* (NBC, 07/10/1960, `1960_kennedy-nixon_2`; Prelinger, Public Domain Mark).
+- `filmes/c2-*.mp4` (Trilha #19-F, C2): cenas longas com som de 8–9,5 min (início, duração), velocidade nativa, sem adaptação, do Internet Archive:
+  `c2-apolice` (17:50, 9:00) e `c2-mollie` (33:00, 9:30) = *His Girl Friday* (1940, `his_girl_friday_ipod`; domínio público, direitos não renovados);
+  `c2-mordomo` (14:30, 9:00) e `c2-tommy` (42:19, 8:41) = *My Man Godfrey* (1936, `MyManGodfrey1936`; domínio público, direitos não renovados);
+  `c2-discurso` (44:30, 9:00) e `c2-clube` (58:10, 8:20) = *Meet John Doe* (1941, `meet_john_doe_ipod`; domínio público, direitos não renovados);
+  `c2-dyle` (44:00, 9:00) e `c2-canfield` (71:30, 9:00) = *Charade* (1963, `charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie`; domínio público, lançado sem aviso de copyright).
+  O mosaico da unidade C2-4 usa o `atomo.mp4` inteiro (14:43).
 - `fotos/<id>.jpg` (Olhar de Detetive): Farm Security Administration / Office of War Information, Library of Congress
   (obras do governo federal dos EUA, domínio público). Russell Lee (Pilottown 1938, Funkley 1937, Tombstone 1940,
   Winton 1937), Arthur Rothstein (Newport 1937), Ben Shahn (Plain City 1938). O número do item da LoC está no app.
